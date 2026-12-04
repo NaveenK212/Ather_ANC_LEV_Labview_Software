@@ -1,24 +1,24 @@
-﻿SL No,Test Name,Expected,LSL,USL,Unit Enable/Disable,Comparison
-1,Ensure all the connections are OK,NA,NA,NA,V,TRUE, in-range?
-2,Turn ON 230V AC Input, Done,NA,NA,NA,TRUE,equal to?
-3,Load the Firmware,PASS,NA,NA,V,TRUE,"equal to?
-4,Unlock Opensesame & Stop console Logs,PASS,NA,NA,V,TRUE,equal to?
-5,Earth Detection,0,NA,NA,V,TRUE,equal to?	
-6,Read Firmware,PASS,NA,NA,V,TRUE,equal to?	
-7,Read & Write PCB Serial No,PASS,NA,NA,V,TRUE,equal to?	
-8,Emergancy Switch Check,PASS,NA,NA,V,TRUE,equal to?
-9,Update WIFI credential,PASS,NA,NA,V,TRUE,equal to?
-10,Reboot,PASS,NA,NA,V,TRUE,equal to?
-11,Unlock Opensesame & Stop console Logs,PASS,NA,NA,V,TRUE,equal to?
-12,WIFI State,Connected,11.3,11.85,V,TRUE, in-range?
-13,WIFI SSID,castor,11.3,11.85,V,TRUE, in-range?
-14,Board revision,Done,NA,NA,NA,TRUE,equal to?
-15,NTC Temp,NA,15,45,V,TRUE,in-range?
-16,ADC RCD Current,NA,11.5,12.5,V,TRUE, in-range?
-17,5V Output volatge,NA,4.7,5.3,V,TRUE, in-range?
-18,3.3V Output volatge,NA,3.1,3.5,V,TRUE,in-range?
-19,D+M Sense,PASS,NA,NA,V,TRUE,equal to?	
-20,Output Weld Sense,1,NA,NA,V,TRUE,equal to?
-21,FW Power Reset,PASS,NA,NA,V,TRUE,equal to?	
-22,Unlock Opensesame & Stop console Logs,PASS,NA,NA,V,TRUE,equal to?
-23,Reset Switch Check,PASS,NA,NA,V,TRUE,equal to?
+﻿SL No,Test Name,Expected,LSL,USL,Unit,Enable/Disable,Comparison,
+1,Ensure all the connections are OK,NA,NA,NA,V,TRUE,in-range?,
+2,Turn ON 230V AC Input, Done,NA,NA,NA,TRUE,equal to?,
+3,Load the Firmware,PASS,NA,NA,V,TRUE,equal to?,
+4,Unlock Opensesame & Stop console Logs,PASS,NA,NA,V,TRUE,equal to?,
+5,Earth Detection,0,NA,NA,V,TRUE,equal to?	,
+6,Read Firmware,PASS,NA,NA,V,TRUE,equal to?	,
+7,Read & Write PCB Serial No,PASS,NA,NA,V,TRUE,equal to?	,
+8,Emergancy Switch Check,PASS,NA,NA,V,TRUE,equal to?,
+9,Update WIFI credential,PASS,NA,NA,V,TRUE,equal to?,
+10,Reboot,PASS,NA,NA,V,TRUE,equal to?,
+11,Unlock Opensesame & Stop console Logs,PASS,NA,NA,V,TRUE,equal to?,
+12,WIFI State,Connected,11.3,11.85,V,TRUE,in-range?,
+13,WIFI SSID,castor,11.3,11.85,V,TRUE,in-range?,
+14,Board revision,Done,NA,NA,NA,TRUE,equal to?,
+15,NTC Temp,NA,15,45,V,TRUE,in-range?,
+16,ADC RCD Current,NA,11.5,12.5,V,TRUE,in-range?,
+17,5V Output volatge,NA,4.7,5.3,V,TRUE,in-range?,
+18,3.3V Output volatge,NA,3.1,3.5,V,TRUE,in-range?,
+19,D+M Sense,PASS,NA,NA,V,TRUE,equal to?	,
+20,Output Weld Sense,1,NA,NA,V,TRUE,equal to?,
+21,FW Power Reset,PASS,NA,NA,V,TRUE,equal to?	,
+22,Unlock Opensesame & Stop console Logs,PASS,NA,NA,V,TRUE,equal to?,
+23,Reset Switch Check,PASS,NA,NA,V,TRUE,equal to?,
